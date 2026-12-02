@@ -213,6 +213,7 @@ svg.ic{width:18px;height:18px;flex:none;display:block}
    TABS (mobile columns)
    ============================================================ */
 .tabs{display:none;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-bottom:12px}
+body.is-empty .tabs{display:none!important}
 .tab{
   border:2px solid var(--line);background:#fff;border-radius:12px;
   padding:7px 2px 6px;display:flex;flex-direction:column;align-items:center;gap:1px;
@@ -297,7 +298,8 @@ svg.ic{width:18px;height:18px;flex:none;display:block}
 .card.dragging{opacity:.32;border-style:dashed;box-shadow:none}
 .card:focus-visible{outline-offset:1px}
 .c-top{display:flex;align-items:flex-start;gap:4px}
-.c-title{font-size:13px;font-weight:700;line-height:1.45;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere;flex:1;min-width:0;padding-top:0}
+.c-title{font-size:13px;font-weight:700;line-height:1.45;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere;flex:1;min-width:0;padding-top:0;
+  display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .c-grip{
   width:20px;height:20px;flex:none;display:grid;place-items:center;border-radius:6px;color:#C6BFAF;
   margin:-1px -3px 0 0;touch-action:none;
